@@ -1,3 +1,5 @@
+<img src="...">
+.png
 <p align="center">
   <b>Page 1: Executive Summary Dashboard</b><br><br>
   <img src="./dashboard_page1.png" width="85%" alt="Dashboard Page 1">
