@@ -9,6 +9,10 @@
   <b>Page 2: Detailed Order-Level Table</b><br><br>
   <img src="./dashboard_page2.png" width="85%" alt="Dashboard Page 2">
 </p>
+<p align="center">
+
+</p>
+
 
 
 # 📊 Superstore Sales & Profitability Analysis — Power BI Dashboard (PR-1)
