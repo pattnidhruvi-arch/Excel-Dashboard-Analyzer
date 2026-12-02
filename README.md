@@ -1,4 +1,15 @@
-<div align="center">
+<p align="center">
+  <b>Page 1: Executive Summary Dashboard</b><br><br>
+  <img src="./dashboard_page1.png" width="85%" alt="Dashboard Page 1">
+</p>
+
+<br>
+
+<p align="center">
+  <b>Page 2: Detailed Order-Level Table</b><br><br>
+  <img src="./dashboard_page2.png" width="85%" alt="Dashboard Page 2">
+</p>
+
 
 # 📊 Superstore Sales & Profitability Analysis — Power BI Dashboard (PR-1)
 
